@@ -14,7 +14,7 @@ Lastly, a GUI is planned but is not needed.
 The code is intended to create an environment where a learning algorithm can be plugged in.  It uses a quick one line calculation to see where the shell will land.  A world is created by creating a `Physics` class which initiates gravity and the like.  The artillery's shot parameters are entered into the `Physics` environment to see if it hit the target.
 
 The classes are listed below, and the functions within them are described on their respective pages:
-+ Artillery
-+ Target
-+ Physics
++ [Artillery](https://github.com/johnberroa/GitHub-Projects/wiki/Artillery)
++ [Target](https://github.com/johnberroa/GitHub-Projects/wiki/Target)
++ [Physics](https://github.com/johnberroa/GitHub-Projects/wiki/Physics)
 + learningMethodTarget (currently a function without a class)
