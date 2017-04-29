@@ -6,5 +6,5 @@ If you would like to see more documentation on a project, let me know and I'll a
 -John
 
 ## Projects
-[Artillery AI](https://github.com/johnberroa/GitHub-Projects/wiki/Artillery-AI)
+[Artillery AI](https://github.com/johnberroa/GitHub-Projects/wiki/Artillery-AI)  
 [Simple Hangman](https://github.com/johnberroa/GitHub-Projects/wiki/Simple-Hangman)
