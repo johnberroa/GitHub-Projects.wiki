@@ -6,15 +6,16 @@ I would like to be able to see which algorithms perform best in learning a simpl
 
 ## Coding Goals
 *Artillery AI* is still in development.  However, the goal is to have a robust simulation of projectile motion that has multiple learnable parameters.  I will consider *Artillery AI* complete when I can plug in a reinforcement and ANN algorithm, and learn to hit a target via learning the shot angle.  The environment will be feature complete when I have implemented the ability to change what parameter the network learns, to include:
++ Angle of shot
 + Power of shot
-+ Weight of shell
++ Weight of shell  
 Lastly, a GUI is planned but is not needed.
 
 ### The Code
 The code is intended to create an environment where a learning algorithm can be plugged in.  It uses a quick one line calculation to see where the shell will land.  A world is created by creating a `Physics` class which initiates gravity and the like.  The artillery's shot parameters are entered into the `Physics` environment to see if it hit the target.
 
 The classes are listed below, and the functions within them are described on their respective pages:
-+ [Artillery](https://github.com/johnberroa/GitHub-Projects/wiki/Artillery)
-+ [Target](https://github.com/johnberroa/GitHub-Projects/wiki/Target)
-+ [Physics](https://github.com/johnberroa/GitHub-Projects/wiki/Physics)
++ [Artillery](https://github.com/johnberroa/GitHub-Projects/wiki/Class_Artillery)
++ [Target](https://github.com/johnberroa/GitHub-Projects/wiki/Class_Target)
++ [Physics](https://github.com/johnberroa/GitHub-Projects/wiki/Class_Physics)
 + learningMethodTarget (currently a function without a class)
