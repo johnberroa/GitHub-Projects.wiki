@@ -9,7 +9,8 @@ I would like to be able to see which algorithms perform best in learning a simpl
 + Angle of shot
 + Power of shot
 + Weight of shell  
-Lastly, a GUI is planned but is not needed.
+
+When importing this file, it is abbreviated as `aal`, for "Artillery Artificial Learning."  Lastly, a GUI is planned but is not needed.
 
 ### The Code
 The code is intended to create an environment where a learning algorithm can be plugged in.  It uses a quick one line calculation to see where the shell will land.  A world is created by creating a `Physics` class which initiates gravity and the like.  The artillery's shot parameters are entered into the `Physics` environment to see if it hit the target.
