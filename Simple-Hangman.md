@@ -6,11 +6,12 @@ The code starts with the `play` function.  This function, on first run, uses fun
 
 ### Input Conditions
 Player input is checked for:
-+Multiple letters (gives user another chance with no strikes)
-+Blank responses (gives user another chance with no strikes)
-+Space responses (gives user another chance with no strikes)
-+Correct responses
-+Wrong responses (gives user a strike)
+
+* Multiple letters (gives user another chance with no strikes)
+* Blank responses (gives user another chance with no strikes)
+* Space responses (gives user another chance with no strikes)
+* Correct responses
+* Wrong responses (gives user a strike)
 
 ### End Conditions
 Winning is defined by guessing the word correctly.  Losing occurs when 6 strikes are accumulated.
